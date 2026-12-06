@@ -39,22 +39,6 @@ Making things. Breaking things, and learning along the way.
 
 ---
 
----
-
-<div align="center">
-
-### GITHUB ACTIVITY
-
-<a href="https://github.com/XiONDiGiTaL">
-  <img src="https://github-readme-stats.vercel.app/api?username=XiONDiGiTaL&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3F80FF&icon_color=3F80FF&text_color=C9D1D9" alt="GitHub Statistics">
-</a>
-
-</div>
-
----
-
----
-
 <div align="center">
 
 ### TECHNOLOGY & TOOLS
