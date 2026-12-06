@@ -59,7 +59,15 @@ Making things. Breaking things, and learning along the way.
   <img src="https://icons.iconarchive.com/icons/dakirby309/simply-styled/128/FL-Studio-icon.png" width="52" height="52" alt="FL Studio">
 </p>
 
-<sub>Software Development · Game Development · Audio Engineering · Music Production</sub>
+**🎨 GRAPHIC DESIGN & VIDEO EDITING**
+
+<p align="center">
+  <img src="https://www.adobe.com/cc-shared/assets/img/product-icons/svg/photoshop-40.svg" width="52" height="52" alt="Adobe Photoshop">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/davinci-resolve/default.svg" width="52" height="52" alt="DaVinci Resolve">
+</p>
+
+<sub>Software Development · Game Development · Audio Engineering · Music & Video Production</sub>
 
 </div>
 
