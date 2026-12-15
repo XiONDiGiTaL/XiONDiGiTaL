@@ -75,7 +75,7 @@ Making things. Breaking things, and learning along the way.
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/audacity/0000CC" width="52" height="52" alt="Audacity">
   &nbsp;&nbsp;&nbsp;
-  <img src="https://icons.iconarchive.com/icons/dakirby309/simply-styled/128/FL-Studio-icon.png" width="52" height="52" alt="FL Studio">
+  <img src="assets/fl-studio-icon.png" width="52" height="52" alt="FL Studio">
 </p>
 
 
